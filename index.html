@@ -68,9 +68,18 @@
     </div>
 
     <div class="hero-photo-bleed">
-      <img class="hero-photo-slide" src="assets/images/hero-bolo-cliente.png" alt="Bolo de chocolate com morangos e brigadeiros, Pedacinho de Amor Bolo">
-      <img class="hero-photo-slide" src="assets/images/hero2-bolo-cliente.png" alt="Bolo rosa com morangos e drapeado de chantilly, Pedacinho de Amor Bolo">
+      <video class="hero-photo-slide" id="heroVideo" autoplay muted loop playsinline poster="assets/images/hero-video-bolo-cliente-poster.jpg" aria-label="Bolo de chocolate com morangos e brigadeiros, Pedacinho de Amor Bolo">
+        <source src="assets/images/hero-video-bolo-cliente.mp4" type="video/mp4">
+      </video>
     </div>
+    <script>
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        var heroVideo = document.getElementById('heroVideo');
+        heroVideo.removeAttribute('autoplay');
+        heroVideo.removeAttribute('loop');
+        heroVideo.pause();
+      }
+    </script>
   </header>
 
   <section class="discover">
